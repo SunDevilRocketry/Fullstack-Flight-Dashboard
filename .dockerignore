@@ -1,0 +1,21 @@
+# Frontend ignores
+frontend/node_modules
+frontend/.next
+frontend/.git
+frontend/Dockerfile
+frontend/docker-compose*
+frontend/npm-debug.log*
+frontend/.env*
+
+# Backend ignores
+backend/__pycache__/
+backend/*.py[cod]
+backend/.venv
+backend/venv/
+backend/.env*
+backend/.git
+backend/Dockerfile
+backend/docker-compose*
+
+# Common ignores
+.DS_Store

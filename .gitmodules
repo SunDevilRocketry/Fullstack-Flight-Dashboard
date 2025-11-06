@@ -1,0 +1,6 @@
+[submodule "Flight-Software-GUI"]
+	path = Flight-Software-GUI
+	url = https://github.com/SunDevilRocketry/Flight-Software-GUI.git
+[submodule "SDEC-API"]
+	path = SDEC-API
+	url = https://github.com/SunDevilRocketry/SDEC-API.git

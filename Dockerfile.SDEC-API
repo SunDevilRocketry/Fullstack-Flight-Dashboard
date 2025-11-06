@@ -1,0 +1,18 @@
+FROM python:3.11-bookworm
+WORKDIR /app
+# Faster, cleaner Python
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV MPLBACKEND=Agg
+# Install deps
+# pynput is causng issues in headless Docker environments
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3-evdev \
+    && rm -rf /var/lib/apt/lists/*
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+# Copy source
+COPY . .
+EXPOSE 5000
+# Start the app (no Flask CLI needed)
+CMD ["python", "app.py"]
